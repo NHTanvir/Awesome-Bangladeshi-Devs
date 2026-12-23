@@ -25,38 +25,38 @@
 | 4 | <img src='https://avatars.githubusercontent.com/u/56669333?v=4' width='40' height='40'> | [@ahammadmejbah](https://github.com/ahammadmejbah) | 28.99 | 620 | 432 | Python |
 | 5 | <img src='https://avatars.githubusercontent.com/u/63500913?u=d43e080e494c62ccba6e8aca5f50731716843b2d&v=4' width='40' height='40'> | [@IAFahim](https://github.com/IAFahim) | 28.94 | 106 | 24 | JavaScript |
 | 6 | <img src='https://avatars.githubusercontent.com/u/7238675?u=702a5cb5aea157eff431215e2de1748dd76d3c06&v=4' width='40' height='40'> | [@audacioustux](https://github.com/audacioustux) | 26.49 | 224 | 72 | Scala |
-| 7 | <img src='https://avatars.githubusercontent.com/u/56682134?u=2d46cfcc080e1e3063b88f493b3045c82a09fcea&v=4' width='40' height='40'> | [@htr-tech](https://github.com/htr-tech) | 23.01 | 13089 | 25856 | Shell |
+| 7 | <img src='https://avatars.githubusercontent.com/u/56682134?u=2d46cfcc080e1e3063b88f493b3045c82a09fcea&v=4' width='40' height='40'> | [@htr-tech](https://github.com/htr-tech) | 23.0 | 13089 | 25856 | Shell |
 | 8 | <img src='https://avatars.githubusercontent.com/u/12933820?u=7544991cab2a70672e81e67541bbaa19efb26b9f&v=4' width='40' height='40'> | [@i-rocky](https://github.com/i-rocky) | 20.16 | 59 | 78 | JavaScript |
 | 9 | <img src='https://avatars.githubusercontent.com/u/7054823?u=175f0d467732aeaa297fbca810a40a2f8b14b9c9&v=4' width='40' height='40'> | [@Moonomo](https://github.com/Moonomo) | 19.9 | 34 | 0 | CSS |
-| 10 | <img src='https://avatars.githubusercontent.com/u/138643922?u=bf24bb7b36df6389386080fcfa034029acbeb9a8&v=4' width='40' height='40'> | [@enayetsyl](https://github.com/enayetsyl) | 18.73 | 9 | 12 | JavaScript |
-| 11 | <img src='https://avatars.githubusercontent.com/u/18002761?u=fdb8ecf9ec1eb4dcebee14dbc0d8068bf3d97dc8&v=4' width='40' height='40'> | [@akram02](https://github.com/akram02) | 17.65 | 114 | 112 | Ruby |
-| 12 | <img src='https://avatars.githubusercontent.com/u/36070006?u=1c0388c06a0277edd455afc91694985bf7518565&v=4' width='40' height='40'> | [@NHTanvir](https://github.com/NHTanvir) | 17.47 | 398 | 670 | PHP |
-| 13 | <img src='https://avatars.githubusercontent.com/u/978907?u=303f51de92eb313c9304649244167ef2bf80022d&v=4' width='40' height='40'> | [@johnefemer](https://github.com/johnefemer) | 17.14 | 56 | 4 | JavaScript |
-| 14 | <img src='https://avatars.githubusercontent.com/u/490779?u=4f7e21c31a733b927a8774585036c60d607af50c&v=4' width='40' height='40'> | [@hasinhayder](https://github.com/hasinhayder) | 16.78 | 6442 | 4274 | HTML |
-| 15 | <img src='https://avatars.githubusercontent.com/u/22114787?u=7aec009a946fb21fc7b634b4a2ac64e80bc40a30&v=4' width='40' height='40'> | [@santoshakil](https://github.com/santoshakil) | 16.63 | 133 | 123205 | Svelte |
+| 10 | <img src='https://avatars.githubusercontent.com/u/36070006?u=1c0388c06a0277edd455afc91694985bf7518565&v=4' width='40' height='40'> | [@NHTanvir](https://github.com/NHTanvir) | 18.76 | 540 | 709 | Rust |
+| 11 | <img src='https://avatars.githubusercontent.com/u/138643922?u=bf24bb7b36df6389386080fcfa034029acbeb9a8&v=4' width='40' height='40'> | [@enayetsyl](https://github.com/enayetsyl) | 18.73 | 9 | 12 | JavaScript |
+| 12 | <img src='https://avatars.githubusercontent.com/u/18002761?u=fdb8ecf9ec1eb4dcebee14dbc0d8068bf3d97dc8&v=4' width='40' height='40'> | [@akram02](https://github.com/akram02) | 18.49 | 114 | 112 | JavaScript |
+| 13 | <img src='https://avatars.githubusercontent.com/u/978907?u=303f51de92eb313c9304649244167ef2bf80022d&v=4' width='40' height='40'> | [@johnefemer](https://github.com/johnefemer) | 17.22 | 56 | 4 | JavaScript |
+| 14 | <img src='https://avatars.githubusercontent.com/u/490779?u=4f7e21c31a733b927a8774585036c60d607af50c&v=4' width='40' height='40'> | [@hasinhayder](https://github.com/hasinhayder) | 16.79 | 6446 | 4276 | CSS |
+| 15 | <img src='https://avatars.githubusercontent.com/u/22114787?u=7aec009a946fb21fc7b634b4a2ac64e80bc40a30&v=4' width='40' height='40'> | [@santoshakil](https://github.com/santoshakil) | 16.76 | 132 | 123789 | Rust |
 | 16 | <img src='https://avatars.githubusercontent.com/u/2099592?u=84b17e52e499cb2b91edfcb4a835f1d07f2beb83&v=4' width='40' height='40'> | [@Asif2BD](https://github.com/Asif2BD) | 16.39 | 97 | 427 | Dockerfile |
 | 17 | <img src='https://avatars.githubusercontent.com/u/22579419?u=63cb546594598def63e08a465f8d306aa66e84fd&v=4' width='40' height='40'> | [@developerjillur](https://github.com/developerjillur) | 16.09 | 194 | 18 | JavaScript |
 | 18 | <img src='https://avatars.githubusercontent.com/u/4245521?u=35e3217fb2d5c2f16b263d3e6a298dd61995044a&v=4' width='40' height='40'> | [@tareq89](https://github.com/tareq89) | 15.96 | 61 | 80 | C# |
-| 19 | <img src='https://avatars.githubusercontent.com/u/70368615?u=531e5c76b8d49dde2850e8785e6f298c88acf320&v=4' width='40' height='40'> | [@KnockOutEZ](https://github.com/KnockOutEZ) | 15.28 | 154 | 5799 | Shell |
-| 20 | <img src='https://avatars.githubusercontent.com/u/6212603?u=6dbb158b3066c5efe7c3e2b009899c92d9c1902b&v=4' width='40' height='40'> | [@auvipy](https://github.com/auvipy) | 14.95 | 983 | 53501 | Python |
-| 21 | <img src='https://avatars.githubusercontent.com/u/72651977?u=75d6c3e2817e7e7cd4fbd08874480c3f458343bc&v=4' width='40' height='40'> | [@cbHasib](https://github.com/cbHasib) | 14.87 | 43 | 13 | HTML |
-| 22 | <img src='https://avatars.githubusercontent.com/u/97046016?u=2d932fb3dc17a5d7f3df615a451f75f428d87d0b&v=4' width='40' height='40'> | [@mdrifat05](https://github.com/mdrifat05) | 14.8 | 10 | 12 | C# |
-| 23 | <img src='https://avatars.githubusercontent.com/u/46926901?u=47cbc7ec010b05210106f1d1b83d945fd6d8bce6&v=4' width='40' height='40'> | [@noruzzamans](https://github.com/noruzzamans) | 14.74 | 39 | 28 | JavaScript |
-| 24 | <img src='https://avatars.githubusercontent.com/u/72186095?u=4e74e2ecb35a64899f74e1f46a796263d1137968&v=4' width='40' height='40'> | [@codewithsadee](https://github.com/codewithsadee) | 14.68 | 7083 | 12601 | CSS |
-| 25 | <img src='https://avatars.githubusercontent.com/u/3125771?u=38b95dcd1ce905f2c8fff553105974c92d26c7ba&v=4' width='40' height='40'> | [@nadimtuhin](https://github.com/nadimtuhin) | 14.08 | 177 | 1227 | JavaScript |
+| 19 | <img src='https://avatars.githubusercontent.com/u/3125771?u=38b95dcd1ce905f2c8fff553105974c92d26c7ba&v=4' width='40' height='40'> | [@nadimtuhin](https://github.com/nadimtuhin) | 15.96 | 177 | 1231 | PHP |
+| 20 | <img src='https://avatars.githubusercontent.com/u/70368615?u=531e5c76b8d49dde2850e8785e6f298c88acf320&v=4' width='40' height='40'> | [@KnockOutEZ](https://github.com/KnockOutEZ) | 15.28 | 154 | 5799 | Shell |
+| 21 | <img src='https://avatars.githubusercontent.com/u/6212603?u=6dbb158b3066c5efe7c3e2b009899c92d9c1902b&v=4' width='40' height='40'> | [@auvipy](https://github.com/auvipy) | 14.93 | 983 | 53501 | Python |
+| 22 | <img src='https://avatars.githubusercontent.com/u/72651977?u=75d6c3e2817e7e7cd4fbd08874480c3f458343bc&v=4' width='40' height='40'> | [@cbHasib](https://github.com/cbHasib) | 14.87 | 43 | 13 | HTML |
+| 23 | <img src='https://avatars.githubusercontent.com/u/97046016?u=2d932fb3dc17a5d7f3df615a451f75f428d87d0b&v=4' width='40' height='40'> | [@mdrifat05](https://github.com/mdrifat05) | 14.8 | 10 | 12 | C# |
+| 24 | <img src='https://avatars.githubusercontent.com/u/46926901?u=47cbc7ec010b05210106f1d1b83d945fd6d8bce6&v=4' width='40' height='40'> | [@noruzzamans](https://github.com/noruzzamans) | 14.74 | 39 | 28 | JavaScript |
+| 25 | <img src='https://avatars.githubusercontent.com/u/72186095?u=4e74e2ecb35a64899f74e1f46a796263d1137968&v=4' width='40' height='40'> | [@codewithsadee](https://github.com/codewithsadee) | 14.68 | 7087 | 12607 | HTML |
 | 26 | <img src='https://avatars.githubusercontent.com/u/73503432?u=eba945cc587f74b62386878e4681a2b46b799216&v=4' width='40' height='40'> | [@learnwithsumit](https://github.com/learnwithsumit) | 14.06 | 7603 | 1919 | JavaScript |
 | 27 | <img src='https://avatars.githubusercontent.com/u/37816541?u=484dd07471b45c4f9d4c7022e0cbd3d8a7cab036&v=4' width='40' height='40'> | [@sadekur](https://github.com/sadekur) | 13.28 | 7 | 32 | JavaScript |
 | 28 | <img src='https://avatars.githubusercontent.com/u/34404032?u=94caba839b62bbfe4b8d689dd7792128c57e09b6&v=4' width='40' height='40'> | [@jobayer977](https://github.com/jobayer977) | 12.62 | 61 | 48 | CSS |
 | 29 | <img src='https://avatars.githubusercontent.com/u/7611746?u=5b0cd1f7adf228e0cfcd77088162cbbfa841e18d&v=4' width='40' height='40'> | [@kingRayhan](https://github.com/kingRayhan) | 12.62 | 360 | 193 | JavaScript |
-| 30 | <img src='https://avatars.githubusercontent.com/u/100969574?u=581318dba72d26e1f20dd541b79174d5e0ae74b9&v=4' width='40' height='40'> | [@sabbir-noyon](https://github.com/sabbir-noyon) | 11.73 | 6702 | 212 | C |
-| 31 | <img src='https://avatars.githubusercontent.com/u/9308275?u=aa56c0eb40405b379a30ccd64143a89f63204d83&v=4' width='40' height='40'> | [@creativehabib](https://github.com/creativehabib) | 11.4 | 6 | 8 | PHP |
-| 32 | <img src='https://avatars.githubusercontent.com/u/185961339?u=990754e1c43f914b6284d590cae10c90814cb3af&v=4' width='40' height='40'> | [@MdShawonForazi](https://github.com/MdShawonForazi) | 11.32 | 7326 | 64 | None |
-| 33 | <img src='https://avatars.githubusercontent.com/u/15268903?u=1302e5128801abc38601a042c7cabb57eef77943&v=4' width='40' height='40'> | [@ShakilAhmedShaj](https://github.com/ShakilAhmedShaj) | 10.93 | 287 | 194 | PHP |
+| 30 | <img src='https://avatars.githubusercontent.com/u/15268903?u=1302e5128801abc38601a042c7cabb57eef77943&v=4' width='40' height='40'> | [@ShakilAhmedShaj](https://github.com/ShakilAhmedShaj) | 12.41 | 287 | 194 | RouterOS Script |
+| 31 | <img src='https://avatars.githubusercontent.com/u/100969574?u=581318dba72d26e1f20dd541b79174d5e0ae74b9&v=4' width='40' height='40'> | [@sabbir-noyon](https://github.com/sabbir-noyon) | 11.73 | 6702 | 212 | C |
+| 32 | <img src='https://avatars.githubusercontent.com/u/9308275?u=aa56c0eb40405b379a30ccd64143a89f63204d83&v=4' width='40' height='40'> | [@creativehabib](https://github.com/creativehabib) | 11.4 | 6 | 8 | JavaScript |
+| 33 | <img src='https://avatars.githubusercontent.com/u/185961339?u=990754e1c43f914b6284d590cae10c90814cb3af&v=4' width='40' height='40'> | [@MdShawonForazi](https://github.com/MdShawonForazi) | 11.34 | 7337 | 64 | None |
 | 34 | <img src='https://avatars.githubusercontent.com/u/71003115?u=50c7860d094b1a79f664cb3635361f523ab21080&v=4' width='40' height='40'> | [@mrx-arafat](https://github.com/mrx-arafat) | 10.9 | 45 | 57 | HTML |
 | 35 | <img src='https://avatars.githubusercontent.com/u/15819498?u=dbc9afeb11a6d3ea86f816426e4447ee987fe528&v=4' width='40' height='40'> | [@EQuimper](https://github.com/EQuimper) | 10.89 | 1421 | 1936 | JavaScript |
 | 36 | <img src='https://avatars.githubusercontent.com/u/23618865?u=379053eb6c46749dea55c3f3e56a0afebcd44b12&v=4' width='40' height='40'> | [@MishukAdhikari](https://github.com/MishukAdhikari) | 10.88 | 46 | 43 | JavaScript |
-| 37 | <img src='https://avatars.githubusercontent.com/u/61944859?u=6f88948d6a9ec474bf9bf358f23975052e6d5514&v=4' width='40' height='40'> | [@KRTirtho](https://github.com/KRTirtho) | 10.84 | 2119 | 52452 | Kotlin |
-| 38 | <img src='https://avatars.githubusercontent.com/u/66651961?u=77f017c8767dd45d07decc4fc2ae2a7e8aadf787&v=4' width='40' height='40'> | [@hasan1119](https://github.com/hasan1119) | 10.84 | 161 | 23 | JavaScript |
+| 37 | <img src='https://avatars.githubusercontent.com/u/66651961?u=77f017c8767dd45d07decc4fc2ae2a7e8aadf787&v=4' width='40' height='40'> | [@hasan1119](https://github.com/hasan1119) | 10.84 | 161 | 23 | JavaScript |
+| 38 | <img src='https://avatars.githubusercontent.com/u/61944859?u=6f88948d6a9ec474bf9bf358f23975052e6d5514&v=4' width='40' height='40'> | [@KRTirtho](https://github.com/KRTirtho) | 10.82 | 2119 | 52452 | Kotlin |
 | 39 | <img src='https://avatars.githubusercontent.com/u/5576949?u=bd0a411a86e0f4ce4ed9afa25c6b1338431dd2bf&v=4' width='40' height='40'> | [@thesabbir](https://github.com/thesabbir) | 10.81 | 260 | 1993 | Shell |
 | 40 | <img src='https://avatars.githubusercontent.com/u/43857625?u=91e349d5590ea2b21cb3bceace36cc0e28b1488a&v=4' width='40' height='40'> | [@mprince2k18](https://github.com/mprince2k18) | 10.51 | 66 | 16 | JavaScript |
 | 41 | <img src='https://avatars.githubusercontent.com/u/124136023?u=500429c3f1f711f36fea3d8090846530a5cc9312&v=4' width='40' height='40'> | [@Tahsin005](https://github.com/Tahsin005) | 10.37 | 65 | 19 | JavaScript |
@@ -69,11 +69,11 @@
 | 48 | <img src='https://avatars.githubusercontent.com/u/38912435?v=4' width='40' height='40'> | [@anisAronno](https://github.com/anisAronno) | 9.7 | 42 | 61 | JavaScript |
 | 49 | <img src='https://avatars.githubusercontent.com/u/230638080?u=6f4957eedb96aaac7774d200a6cebbd38b42b859&v=4' width='40' height='40'> | [@mhhridoy7907](https://github.com/mhhridoy7907) | 9.34 | 3338 | 209 | JavaScript |
 | 50 | <img src='https://avatars.githubusercontent.com/u/10533912?u=edc35b1d510c1c7ed2dd0c5994692811ee967def&v=4' width='40' height='40'> | [@TriptoAfsin](https://github.com/TriptoAfsin) | 9.31 | 97 | 199 | JavaScript |
-| 51 | <img src='https://avatars.githubusercontent.com/u/11497423?v=4' width='40' height='40'> | [@imranhsayed](https://github.com/imranhsayed) | 9.31 | 2323 | 4767 | PHP |
+| 51 | <img src='https://avatars.githubusercontent.com/u/11497423?v=4' width='40' height='40'> | [@imranhsayed](https://github.com/imranhsayed) | 9.3 | 2323 | 4767 | PHP |
 | 52 | <img src='https://avatars.githubusercontent.com/u/44565867?u=544c5a2c64c23b3bb7038bac5ffc11539e8ba609&v=4' width='40' height='40'> | [@pronob1010](https://github.com/pronob1010) | 9.28 | 37 | 33 | JavaScript |
-| 53 | <img src='https://avatars.githubusercontent.com/u/107450069?u=f8750f856483099271df36051a5f4db72f8ebf9c&v=4' width='40' height='40'> | [@swadhinbiswas](https://github.com/swadhinbiswas) | 9.26 | 116 | 519 | Astro |
-| 54 | <img src='https://avatars.githubusercontent.com/u/63045920?u=a05ff279f851449a8f3bcb65f5eb502e36b469f6&v=4' width='40' height='40'> | [@wasi-master](https://github.com/wasi-master) | 9.11 | 264 | 6654 | CSS |
-| 55 | <img src='https://avatars.githubusercontent.com/u/65137116?u=f326b3d24a4dadc1235d2fb3b41cfb0d7b7af87c&v=4' width='40' height='40'> | [@beyourahi](https://github.com/beyourahi) | 9.05 | 27 | 12 | JavaScript |
+| 53 | <img src='https://avatars.githubusercontent.com/u/107450069?u=f8750f856483099271df36051a5f4db72f8ebf9c&v=4' width='40' height='40'> | [@swadhinbiswas](https://github.com/swadhinbiswas) | 9.23 | 117 | 520 | Rust |
+| 54 | <img src='https://avatars.githubusercontent.com/u/65137116?u=f326b3d24a4dadc1235d2fb3b41cfb0d7b7af87c&v=4' width='40' height='40'> | [@beyourahi](https://github.com/beyourahi) | 9.19 | 26 | 12 | Svelte |
+| 55 | <img src='https://avatars.githubusercontent.com/u/63045920?u=a05ff279f851449a8f3bcb65f5eb502e36b469f6&v=4' width='40' height='40'> | [@wasi-master](https://github.com/wasi-master) | 9.17 | 266 | 6684 | CSS |
 | 56 | <img src='https://avatars.githubusercontent.com/u/27825160?u=89638bbc5427bbb9e60735f396be1c5b0d896cc4&v=4' width='40' height='40'> | [@Ekram70](https://github.com/Ekram70) | 8.87 | 8 | 7 | JavaScript |
 | 57 | <img src='https://avatars.githubusercontent.com/u/18544717?u=d9286b678ee851731c632a4a2659226c997ea591&v=4' width='40' height='40'> | [@zonayedpca](https://github.com/zonayedpca) | 8.8 | 2259 | 763 | JavaScript |
 | 58 | <img src='https://avatars.githubusercontent.com/u/81983264?u=22ae958d9f25a092be105f43a1c0a7264cadd5c0&v=4' width='40' height='40'> | [@JubayerRiyad](https://github.com/JubayerRiyad) | 8.76 | 5611 | 131 | CSS |
@@ -89,17 +89,17 @@
 | 68 | <img src='https://avatars.githubusercontent.com/u/38567217?u=7cc773113cfce6743ab4fa33fb5ce06aa0e2ca7e&v=4' width='40' height='40'> | [@Shorno](https://github.com/Shorno) | 8.14 | 12 | 0 | JavaScript |
 | 69 | <img src='https://avatars.githubusercontent.com/u/99077742?u=77e9c1dd41713c45abfe50442497014c10b9019b&v=4' width='40' height='40'> | [@muj-i](https://github.com/muj-i) | 8.04 | 15 | 12 | Shell |
 | 70 | <img src='https://avatars.githubusercontent.com/u/81862443?u=d26276089e3fa43eaf82778a77afd7bdf826dfa4&v=4' width='40' height='40'> | [@bimashazaman](https://github.com/bimashazaman) | 8.02 | 732 | 49 | JavaScript |
-| 71 | <img src='https://avatars.githubusercontent.com/u/30217066?u=a727435e4b1fc1860eef7536767d92fb58e8b347&v=4' width='40' height='40'> | [@pesnik](https://github.com/pesnik) | 7.98 | 56 | 17 | Python |
-| 72 | <img src='https://avatars.githubusercontent.com/u/65955270?v=4' width='40' height='40'> | [@faisal2410](https://github.com/faisal2410) | 7.91 | 646 | 130 | JavaScript |
-| 73 | <img src='https://avatars.githubusercontent.com/u/1053500?u=9e6adba62d0bd8face8409cfe09fe9e89c9e5b9d&v=4' width='40' height='40'> | [@techjewel](https://github.com/techjewel) | 7.9 | 228 | 73 | JavaScript |
-| 74 | <img src='https://avatars.githubusercontent.com/u/11865446?u=011cda5b89ad4998f0d8dc5aa1ad67abb2a7913d&v=4' width='40' height='40'> | [@jnahian](https://github.com/jnahian) | 7.88 | 14 | 62 | JavaScript |
-| 75 | <img src='https://avatars.githubusercontent.com/u/61211600?u=88cb84b8c9a42698ace7534c61fed6168f69b2b9&v=4' width='40' height='40'> | [@Jisan-mia](https://github.com/Jisan-mia) | 7.85 | 164 | 150 | JavaScript |
+| 71 | <img src='https://avatars.githubusercontent.com/u/1053500?u=9e6adba62d0bd8face8409cfe09fe9e89c9e5b9d&v=4' width='40' height='40'> | [@techjewel](https://github.com/techjewel) | 8.02 | 228 | 73 | PHP |
+| 72 | <img src='https://avatars.githubusercontent.com/u/11865446?u=011cda5b89ad4998f0d8dc5aa1ad67abb2a7913d&v=4' width='40' height='40'> | [@jnahian](https://github.com/jnahian) | 7.98 | 14 | 63 | Swift |
+| 73 | <img src='https://avatars.githubusercontent.com/u/65955270?v=4' width='40' height='40'> | [@faisal2410](https://github.com/faisal2410) | 7.91 | 646 | 130 | PHP |
+| 74 | <img src='https://avatars.githubusercontent.com/u/30217066?u=a727435e4b1fc1860eef7536767d92fb58e8b347&v=4' width='40' height='40'> | [@pesnik](https://github.com/pesnik) | 7.89 | 52 | 17 | Rust |
+| 75 | <img src='https://avatars.githubusercontent.com/u/61211600?u=88cb84b8c9a42698ace7534c61fed6168f69b2b9&v=4' width='40' height='40'> | [@Jisan-mia](https://github.com/Jisan-mia) | 7.85 | 164 | 150 | HTML |
 | 76 | <img src='https://avatars.githubusercontent.com/u/38876495?u=39b22eb8cce16f087b18beff7e86c385fdde98e9&v=4' width='40' height='40'> | [@arctronic](https://github.com/arctronic) | 7.82 | 39 | 225 | C |
 | 77 | <img src='https://avatars.githubusercontent.com/u/28106814?u=eac36d052b4b53a4c5c052fa7924ffe9e0ca92eb&v=4' width='40' height='40'> | [@siraajul](https://github.com/siraajul) | 7.76 | 71 | 77 | C |
 | 78 | <img src='https://avatars.githubusercontent.com/u/77893877?u=ae21eb8ec8f8effa051036f5a4f06cd79dc3ac7c&v=4' width='40' height='40'> | [@2u841r](https://github.com/2u841r) | 7.71 | 83 | 15 | MDX |
-| 79 | <img src='https://avatars.githubusercontent.com/u/8284972?u=60e947117ddb029613589b095264fcaf9403d98f&v=4' width='40' height='40'> | [@entrptaher](https://github.com/entrptaher) | 7.66 | 953 | 4327 | JavaScript |
+| 79 | <img src='https://avatars.githubusercontent.com/u/8284972?u=60e947117ddb029613589b095264fcaf9403d98f&v=4' width='40' height='40'> | [@entrptaher](https://github.com/entrptaher) | 7.65 | 953 | 4327 | JavaScript |
 | 80 | <img src='https://avatars.githubusercontent.com/u/8996190?v=4' width='40' height='40'> | [@polashmahmud](https://github.com/polashmahmud) | 7.64 | 195 | 96 | Vue |
-| 81 | <img src='https://avatars.githubusercontent.com/u/108542798?u=966054f20bcb050018cc3639aeeb0be50f655d13&v=4' width='40' height='40'> | [@badhon495](https://github.com/badhon495) | 7.59 | 28 | 64545 | JavaScript |
+| 81 | <img src='https://avatars.githubusercontent.com/u/108542798?u=966054f20bcb050018cc3639aeeb0be50f655d13&v=4' width='40' height='40'> | [@badhon495](https://github.com/badhon495) | 7.57 | 28 | 64545 | JavaScript |
 | 82 | <img src='https://avatars.githubusercontent.com/u/83487057?u=5c0c48d0e8fc5eaf10799daccd69efbf468df380&v=4' width='40' height='40'> | [@MdWahiduzzamanEmon](https://github.com/MdWahiduzzamanEmon) | 7.56 | 19 | 23 | JavaScript |
 | 83 | <img src='https://avatars.githubusercontent.com/u/112241372?u=43d26f80eb6859a3aeb85194e8014bb4cedc956e&v=4' width='40' height='40'> | [@mdtanvirahamedshanto](https://github.com/mdtanvirahamedshanto) | 7.52 | 1204 | 46 | TypeScript |
 | 84 | <img src='https://avatars.githubusercontent.com/u/58442165?u=d96973f6570c7d2f53750501ee2638f1740de1b8&v=4' width='40' height='40'> | [@MdHRShohel](https://github.com/MdHRShohel) | 7.51 | 104 | 67 | JavaScript |
@@ -143,7 +143,7 @@
 | 122 | <img src='https://avatars.githubusercontent.com/u/10324303?u=fe708119e9bee7eae0956f6f00f0c02377e8f4b4&v=4' width='40' height='40'> | [@hasanmonsur](https://github.com/hasanmonsur) | 6.12 | 579 | 51 | C# |
 | 123 | <img src='https://avatars.githubusercontent.com/u/5650785?u=4968d36e099f4e2fdcde75481e87dedbb37ed9b1&v=4' width='40' height='40'> | [@s4kibs4mi](https://github.com/s4kibs4mi) | 6.12 | 780 | 6379 | Kotlin |
 | 124 | <img src='https://avatars.githubusercontent.com/u/7108425?u=8e0e0a0b46c4a14cf804b20601e7ea5ae3b7b48a&v=4' width='40' height='40'> | [@orvi2014](https://github.com/orvi2014) | 6.11 | 50 | 52 | JavaScript |
-| 125 | <img src='https://avatars.githubusercontent.com/u/191543?v=4' width='40' height='40'> | [@masnun](https://github.com/masnun) | 6.1 | 1326 | 537 | JavaScript |
+| 125 | <img src='https://avatars.githubusercontent.com/u/191543?v=4' width='40' height='40'> | [@masnun](https://github.com/masnun) | 6.09 | 1326 | 537 | JavaScript |
 | 126 | <img src='https://avatars.githubusercontent.com/u/39999533?u=343bfd56a966c3d0126c8e8082eb7cd9ab63a420&v=4' width='40' height='40'> | [@shakilahmedatik](https://github.com/shakilahmedatik) | 6.09 | 1372 | 216 | JavaScript |
 | 127 | <img src='https://avatars.githubusercontent.com/u/12676368?u=417fdffc910fe3f117d540df01cdf8be6193077b&v=4' width='40' height='40'> | [@zedrex](https://github.com/zedrex) | 6.09 | 87 | 169 | C |
 | 128 | <img src='https://avatars.githubusercontent.com/u/44812376?u=427d7758ab6b80d6a562544953980c4434c62a6c&v=4' width='40' height='40'> | [@imhayatunnabi](https://github.com/imhayatunnabi) | 6.08 | 30 | 16 | CSS |
@@ -183,7 +183,7 @@
 | 162 | <img src='https://avatars.githubusercontent.com/u/96582735?u=aa7e0a4eaa8bed2c85cbda39ef6c73df6040808c&v=4' width='40' height='40'> | [@maruf010](https://github.com/maruf010) | 5.42 | 14 | 0 | JavaScript |
 | 163 | <img src='https://avatars.githubusercontent.com/u/121648135?u=1f194821d97fec5eb28d0646c681d9bb428180bf&v=4' width='40' height='40'> | [@NahidAhmed47](https://github.com/NahidAhmed47) | 5.41 | 34 | 22 | JavaScript |
 | 164 | <img src='https://avatars.githubusercontent.com/u/104062645?u=2a635e2d7a69f4d55713489e0f2d1d8b2239f62e&v=4' width='40' height='40'> | [@noorjsdivs](https://github.com/noorjsdivs) | 5.41 | 880 | 713 | JavaScript |
-| 165 | <img src='https://avatars.githubusercontent.com/u/86232329?u=db7bef030be50d9e363cce0f34a301ee4c544489&v=4' width='40' height='40'> | [@rizwansammo](https://github.com/rizwansammo) | 5.4 | 1103 | 68 | C |
+| 165 | <img src='https://avatars.githubusercontent.com/u/86232329?u=db7bef030be50d9e363cce0f34a301ee4c544489&v=4' width='40' height='40'> | [@rizwansammo](https://github.com/rizwansammo) | 5.39 | 1103 | 68 | C |
 | 166 | <img src='https://avatars.githubusercontent.com/u/42797913?u=7dacbe8f28bc1d9a59c8a55a5b987e11e2bbb75b&v=4' width='40' height='40'> | [@nahidthenh](https://github.com/nahidthenh) | 5.37 | 7 | 16 | JavaScript |
 | 167 | <img src='https://avatars.githubusercontent.com/u/27774290?u=8418a1b8af679e0deb23d21e46f537f7caca5bfd&v=4' width='40' height='40'> | [@MS-Jahan](https://github.com/MS-Jahan) | 5.36 | 50 | 56 | Python |
 | 168 | <img src='https://avatars.githubusercontent.com/u/8663561?u=807eb5fb66bf188bd3f56205f7d9b229dedfffd5&v=4' width='40' height='40'> | [@SOURAV-ROY](https://github.com/SOURAV-ROY) | 5.33 | 82 | 66 | JavaScript |
@@ -206,8 +206,8 @@
 | 185 | <img src='https://avatars.githubusercontent.com/u/9632756?u=2f929f217a4d415c0d0b12881fc6515605c09809&v=4' width='40' height='40'> | [@rescenic](https://github.com/rescenic) | 5.11 | 1335 | 56 | Batchfile |
 | 186 | <img src='https://avatars.githubusercontent.com/u/77448606?u=2befd331125afa7deed900b45d71b741e86e576e&v=4' width='40' height='40'> | [@fnnaeem1881](https://github.com/fnnaeem1881) | 5.1 | 10 | 10 | HTML |
 | 187 | <img src='https://avatars.githubusercontent.com/u/155494150?u=ecd4e2af2a747d37dbd847613298d4680d05d7d5&v=4' width='40' height='40'> | [@perashanid](https://github.com/perashanid) | 5.09 | 85 | 296 | Shell |
-| 188 | <img src='https://avatars.githubusercontent.com/u/54956390?u=22f986c3adffd32656e588688db8cc73e45f174a&v=4' width='40' height='40'> | [@Iftu119](https://github.com/Iftu119) | 5.09 | 61 | 55738 | MATLAB |
-| 189 | <img src='https://avatars.githubusercontent.com/u/43307955?u=c28408a02198694c6d804cac2836a2ec071cc9bd&v=4' width='40' height='40'> | [@monir6163](https://github.com/monir6163) | 5.09 | 55 | 16 | JavaScript |
+| 188 | <img src='https://avatars.githubusercontent.com/u/43307955?u=c28408a02198694c6d804cac2836a2ec071cc9bd&v=4' width='40' height='40'> | [@monir6163](https://github.com/monir6163) | 5.09 | 55 | 16 | JavaScript |
+| 189 | <img src='https://avatars.githubusercontent.com/u/54956390?u=22f986c3adffd32656e588688db8cc73e45f174a&v=4' width='40' height='40'> | [@Iftu119](https://github.com/Iftu119) | 5.07 | 61 | 55738 | MATLAB |
 | 190 | <img src='https://avatars.githubusercontent.com/u/33233680?u=7122f756c2bcd77c0c45f73366d83cb98c54d120&v=4' width='40' height='40'> | [@TariqulislamTuhin](https://github.com/TariqulislamTuhin) | 5.06 | 24 | 1 | JavaScript |
 | 191 | <img src='https://avatars.githubusercontent.com/u/208544?v=4' width='40' height='40'> | [@torifat](https://github.com/torifat) | 5.03 | 939 | 1910 | Swift |
 | 192 | <img src='https://avatars.githubusercontent.com/u/21066418?u=ef08bed3b3e6a48b97510724ed6b8253e07c1e2e&v=4' width='40' height='40'> | [@shuvroroy](https://github.com/shuvroroy) | 5.02 | 210 | 660 | JavaScript |
@@ -402,7 +402,7 @@
 | 381 | <img src='https://avatars.githubusercontent.com/u/31690243?u=ec0b3398651e0361f59f3856456de55ebdb5881c&v=4' width='40' height='40'> | [@evanemran](https://github.com/evanemran) | 3.6 | 343 | 236 | C# |
 | 382 | <img src='https://avatars.githubusercontent.com/u/70331283?u=c222021073c254a5c8ed1d83c24ff467947fbbf7&v=4' width='40' height='40'> | [@Masum-MSNR](https://github.com/Masum-MSNR) | 3.6 | 11 | 23 | Python |
 | 383 | <img src='https://avatars.githubusercontent.com/u/174169206?u=c32cacb598e5fe473e2e3f58b39ed77d61a50e52&v=4' width='40' height='40'> | [@mojahidmamu](https://github.com/mojahidmamu) | 3.59 | 239 | 32 | JavaScript |
-| 384 | <img src='https://avatars.githubusercontent.com/u/38496311?u=812a5e659de1ca66c6bed5db45fe1c6c46e30cbc&v=4' width='40' height='40'> | [@ShaifArfan](https://github.com/ShaifArfan) | 3.59 | 944 | 2166 | CSS |
+| 384 | <img src='https://avatars.githubusercontent.com/u/38496311?u=812a5e659de1ca66c6bed5db45fe1c6c46e30cbc&v=4' width='40' height='40'> | [@ShaifArfan](https://github.com/ShaifArfan) | 3.58 | 944 | 2166 | CSS |
 | 385 | <img src='https://avatars.githubusercontent.com/u/19238216?u=c523e66d156016d58d7148aadd767ef8c1204e93&v=4' width='40' height='40'> | [@shahnewaztameem](https://github.com/shahnewaztameem) | 3.58 | 868 | 51 | JavaScript |
 | 386 | <img src='https://avatars.githubusercontent.com/u/67538730?u=99743f2eda0059c3f46345297647443a798d2394&v=4' width='40' height='40'> | [@ashrafulislampro](https://github.com/ashrafulislampro) | 3.58 | 11 | 10 | JavaScript |
 | 387 | <img src='https://avatars.githubusercontent.com/u/99108560?u=1b0fdaf2b8b0f6cb6fea0f10d60557d1bb07b91e&v=4' width='40' height='40'> | [@iamibrahimriaz](https://github.com/iamibrahimriaz) | 3.58 | 11 | 1 | JavaScript |
@@ -467,7 +467,7 @@
 | 446 | <img src='https://avatars.githubusercontent.com/u/3764835?u=9e6eaeca306179167cb7968e331da0335648a6db&v=4' width='40' height='40'> | [@mhrubel](https://github.com/mhrubel) | 3.33 | 9 | 6 | CSS |
 | 447 | <img src='https://avatars.githubusercontent.com/u/43469396?u=b252108926ba45eb23bb6d37a09054ac602ad084&v=4' width='40' height='40'> | [@fuadnafiz98](https://github.com/fuadnafiz98) | 3.33 | 73 | 20 | JavaScript |
 | 448 | <img src='https://avatars.githubusercontent.com/u/19823133?u=7fb6c7c0be573dd13b76bcb2983eef72e768aa17&v=4' width='40' height='40'> | [@towfiq-ul](https://github.com/towfiq-ul) | 3.32 | 87 | 47 | Shell |
-| 449 | <img src='https://avatars.githubusercontent.com/u/8705495?u=4961fae63c9e299ee3598354f24ecf16625aa362&v=4' width='40' height='40'> | [@ParishKhan](https://github.com/ParishKhan) | 3.29 | 9 | 524 | JavaScript |
+| 449 | <img src='https://avatars.githubusercontent.com/u/8705495?u=4961fae63c9e299ee3598354f24ecf16625aa362&v=4' width='40' height='40'> | [@ParishKhan](https://github.com/ParishKhan) | 3.28 | 9 | 524 | JavaScript |
 | 450 | <img src='https://avatars.githubusercontent.com/u/59261191?u=f4c3e6b6ddd160f2f8095a2efe145344d86df411&v=4' width='40' height='40'> | [@AntsyLich](https://github.com/AntsyLich) | 3.27 | 756 | 27 | Kotlin |
 | 451 | <img src='https://avatars.githubusercontent.com/u/29119872?u=0e13d9b0ca37ba43599235c1e7282d6a703c2dc4&v=4' width='40' height='40'> | [@nsourov](https://github.com/nsourov) | 3.27 | 46 | 32 | JavaScript |
 | 452 | <img src='https://avatars.githubusercontent.com/u/72338641?u=e21ba1bd8549bb365ed8b7dfe474184b6144e8cc&v=4' width='40' height='40'> | [@ashiqur0](https://github.com/ashiqur0) | 3.26 | 11 | 3 | JavaScript |
@@ -525,7 +525,7 @@
 ## Stats
 
 - Total Developers: 3,673
-- Total Stars: 673,994
+- Total Stars: 674,661
 - Top Community Language: JavaScript
 
 ## How to Add Yourself
@@ -533,4 +533,4 @@
 Please open an [Add Developer Issue](https://github.com/sharf-shawon/Awesome-Bangladeshi-Devs/issues/new?template=add_developer.yml) and fill in your GitHub username and location. The pipeline will automatically validate and add you to the list!
 
 ---
-*Last updated on 2026-12-22 05:25 UTC*
+*Last updated on 2026-12-23 04:11 UTC*
